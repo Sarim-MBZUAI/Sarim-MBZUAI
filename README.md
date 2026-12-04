@@ -43,7 +43,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=RMcwdxkA
 
 
 ## Some of my Github Public Stats
-[![My Github Stats](https://github-readme-stats.vercel.app/api?username=Sarim-MBZUAI&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)](https://github.com/Sarim-MBZUAI)
+[![My Github Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sarim-MBZUAI&theme=github_dark)](https://github.com/Sarim-MBZUAI)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Sarim-MBZUAI&color=blue)
 
